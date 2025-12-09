@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100">
+  <!-- Image -->
+  <image href="logo.png" x="0" y="0" height="100" />
+
+  <!-- Text VSR (no left space) -->
+  <text
+    x="0"
+    y="70"
+    font-family="Arial, sans-serif"
+    font-size="60"
+    font-weight="bold"
+    fill="black">
+    VSR
+  </text>
+</svg>
